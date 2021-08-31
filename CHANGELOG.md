@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2 - 2021-08-31
+
+- Fix Safari fallback for matchMedia listeners
+
 ## 1.0.1 - 2021-07-31
 
 - Tested with WordPress 5.8
