@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.0 - 2021-09-29
+
+- Add top-right position option
+
 ## 1.0.2 - 2021-08-31
 
 - Fix Safari fallback for matchMedia listeners
