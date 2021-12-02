@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.1 - 2021-12-02
+
+- Document CSS variables for custom colours
+
 ## 1.1.0 - 2021-09-29
 
 - Add top-right position option

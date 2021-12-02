@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       WP Dark Mode Toggle
  * Description:       A lightweight dark/light switch for your site that remembers each visitor's choice.
- * Version:           1.1.0
+ * Version:           1.1.1
  * Requires at least: 5.6
  * Requires PHP:      7.4
  * Author:            Kazim Ali
@@ -12,7 +12,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'WPDMT_VERSION', '1.1.0' );
+define( 'WPDMT_VERSION', '1.1.1' );
 define( 'WPDMT_OPTION', 'wpdmt_settings' );
 
 function wpdmt_settings() {
