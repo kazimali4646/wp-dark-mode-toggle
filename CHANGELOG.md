@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.2 - 2022-02-19
+
+- Tested with WordPress 5.9
+
 ## 1.1.1 - 2021-12-02
 
 - Document CSS variables for custom colours
