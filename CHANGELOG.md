@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.4 - 2022-11-10
+
+- Improve contrast for form fields in dark mode
+
 ## 1.1.3 - 2022-06-23
 
 - Tested with WordPress 6.0
