@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.6 - 2023-02-26
+
+- Respect prefers-reduced-motion for the toggle animation
+
 ## 1.1.5 - 2022-11-30
 
 - Tested with WordPress 6.1
