@@ -32,7 +32,7 @@ html.wpdmt-dark {
 ## Requirements
 
 - Requires: WordPress 5.6+, PHP 7.4+
-- Tested up to: WordPress 6.1
+- Tested up to: WordPress 6.2
 
 ## License
 
